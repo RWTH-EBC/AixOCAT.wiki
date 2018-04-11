@@ -1,6 +1,6 @@
 ## 1. Legal
 
-### 1.1. Disclaimer.................................................................................................................
+### 1.1. Disclaimer
 
 ```
 The software modules included in the OSCAT library are offered with the intent to
@@ -23,7 +23,7 @@ damage. The present license agreements and disclaimers are equally valid for the
 software library, and the descriptions and explanations given in this manual, even
 when this is not mentioned explicitly.
 ```
-### 1.2. License Terms...........................................................................................................
+### 1.2. License Terms
 
 ```
 The use of the OSCAT library is free of charge and it can be utilized for private or
@@ -33,7 +33,7 @@ If the library is offered in electronic form for download or distributed on data
 it has to be ensured that a clearly visible reference to OSCAT and a link to
 WWW.OSCAT.DE are included accordingly.
 ```
-### 1.3. Registered trademarks..............................................................................................
+### 1.3. Registered trademarks
 
 ```
 All the trademarks used in this description are applied without reference to their
@@ -42,9 +42,7 @@ used trademarks are the property of their respective owners. Therefore, commerci
 use of the description, or excerpts of it, is not permitted.
 ```
 
-Chapter 1. Legal
-
-### 1.4. Intended Use.............................................................................................................
+### 1.4. Intended Use
 
 ```
 The software modules included in the OSCAT library and described in this
@@ -54,7 +52,7 @@ regulations which come into effect with the use of the software modules. OSCAT
 does not refer to these standards or regulations in either the manual or the software
 itself.
 ```
-### 1.5. Other........................................................................................................................
+### 1.5. Other
 
 ```
 All legally binding regulations can be found solely in chapter 1 of the user manual.
