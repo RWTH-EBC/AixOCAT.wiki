@@ -2,7 +2,7 @@ Welcome to the documentation of the OSCAT BASIC Library!
 The documentation contains the following main sections.
 
 ### Table of Contents
-1. [Legal]()
+1. [Legal](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-Legal)
 1. [Introduction]()
 1. [Data types of the OSCAT Library]()
 1. [Other Functions]()
