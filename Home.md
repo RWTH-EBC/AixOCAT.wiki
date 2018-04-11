@@ -1,6 +1,4 @@
-Welcome to the AixOCAT wiki!
-
-Welcome to the AixLib Wiki!
+Welcome to the AixOCAT Wiki!
 
 The Wiki is divided into the following main parts:
 
