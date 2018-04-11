@@ -6,7 +6,7 @@ The documentation contains the following main sections.
 1. [Introduction](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-Introduction)
 1. [Data types of the OSCAT Library](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-Datatypes)
 1. [Other Functions](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-OtherFunctions)
-1. [Mathematics]()
+1. [Mathematics](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-Mathematics)
 1. [Arrays]()
 1. [Complex Mathematics]()
 1. [Arithmetics with Double Precision]()
