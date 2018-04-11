@@ -28,7 +28,7 @@ If
 - you have a better solution for adding images to the Wiki,
 - ...
 
-Make sure to raise the issue on our [Issue Tracker](https://github.com/RWTH-EBC/AixLib/issues)!
+Make sure to raise the issue on our [Issue Tracker](https://github.com/RWTH-EBC/AixOCAT/issues)!
 
 
 
