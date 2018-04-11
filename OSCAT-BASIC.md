@@ -21,7 +21,7 @@ The documentation contains the following main sections.
 1. [Latches, Flip-Flop and Shift Register       ]()
 1. [Signal Generators                           ]()
 1. [Signal Processing                           ]()
-1. [Sensors                                     ]()
+1. [Sensors                                     ](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-Sensors)
 1. [Measuring Modules                           ](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-MeasuringModules)
 1. [Calculations                                ](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-Calculations)
 1. [Control Modules                             ](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-ControlModules)
