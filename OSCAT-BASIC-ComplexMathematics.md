@@ -223,7 +223,7 @@ Output COMPLEX (result)
 ```
 CMUL Multiplies two complex numbers X and Y.
 ```
-### 7.19. CPOL.
+### 7.19. CPOL
 
 ```
 Type Function: COMPLEX
