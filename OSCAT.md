@@ -3,8 +3,8 @@ Infos on
 http://www.oscat.de/
 
 From the official OSCAT documentation: (http://www.oscat.de/component/jdownloads/download/2-oscat-basic/7-oscat-basic333-de.html)
-
-# Disclaimer
+# Legal
+## Disclaimer
 The software modules included in the OSCAT library are offered with the intent to
 serve as a template and guideline for software development for PLC according to
 IEC61131-3. A functional guarantee is not offered by the programmers and is
@@ -31,20 +31,20 @@ has to be free of charge and contain a reference to our webpage WWW.OSCAT.DE.
 If the library is offered in electronic form for download or distributed on data carriers,
 it has to be ensured that a clearly visible reference to OSCAT and a link to
 WWW.OSCAT.DE are included accordingly.
-# Registered trademarks
+## Registered trademarks
 All the trademarks used in this description are applied without reference to their
 registration or owner. The existence of such rights can therefore not be ruled out. The
 used trademarks are the property of their respective owners. Therefore, commercial
 use of the description, or excerpts of it, is not permitted.
 
-# Intended Use
+## Intended Use
 The software modules included in the OSCAT library and described in this
 documentation were exclusively developed for professionals who have had training in
 PLC. The users are responsible for complying with all applicable standards and
 regulations which come into effect with the use of the software modules. OSCAT
 does not refer to these standards or regulations in either the manual or the software
 itself.
-# Other
+## Other
 All legally binding regulations can be found solely in chapter 1 of the user manual.
 Deduction or acquisition of legal claims based on the content of the manual, apart
 from the provisions stipulated in chapter 1, is completely ruled out. 
