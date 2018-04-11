@@ -72,7 +72,7 @@ Output REAL (output value)
 ```
 ATANH calculates the Arcus Hyperbolic tangent as follows:
 ```
-### 5.7. BETA.
+### 5.7. BETA
 
 ```
 Type Function: REAL
@@ -86,7 +86,7 @@ BETA computes the Euler Beta function.
 
 
 
-### 5.8. BINOM.
+### 5.8. BINOM
 
 ```
 Type Function: DINT
@@ -124,7 +124,7 @@ Output REAL (output value)
 ```
 CAUCHYCD calculated the distribution function after Cauchy.
 ```
-### 5.11. CEIL.
+### 5.11. CEIL
 
 ```
 Type Function: INT
@@ -141,7 +141,7 @@ CEIL(2) = 2
 
 
 
-### 5.12. CEIL2.
+### 5.12. CEIL2
 
 ```
 Type Function: DINT
@@ -155,7 +155,7 @@ Example: CEIL2(3.14) = 4
 CEIL2(-3.14) = -3
 CEIL2(2) = 2
 ```
-### 5.13. CMP.
+### 5.13. CMP
 
 ```
 Type Function: BOOL
@@ -226,7 +226,7 @@ function to deliver a useful result.
 D_TRUNC(1.6) = 1
 D_TRUNC(-1.6) = -1
 ```
-### 5.17. DEC1.
+### 5.17. DEC1
 
 ```
 Type Function: INT
@@ -238,7 +238,7 @@ Output INT ( Return Value )
 DEC1 counts the variable X from N-1 to 0 and then starts again at N-1, so
 that exactly N diferent starting values are generated at N-1 through 0.
 ```
-### 5.18. DEG.
+### 5.18. DEG
 
 ```
 Type Function: REAL
@@ -318,7 +318,7 @@ EVEN(3) returns FALSE
 
 
 
-### 5.23. EXP10.
+### 5.23. EXP10
 
 ```
 Type Function: REAL
@@ -331,7 +331,7 @@ Exp10 (2) = 100
 EXP10(0) = 1
 EXP10(3.14) = 1380.384265
 ```
-### 5.24. EXPN.
+### 5.24. EXPN
 
 ```
 Type Function: REAL
@@ -385,7 +385,7 @@ The Fibonacci number of X is equal to the sum of the Fibonacci numbers of
 X-1 and X-2. The function can compute the Fibonacci numbers up to 46, if
 X < 0 or greater than 46, the function returns -1.
 ```
-### 5.27. FLOOR.
+### 5.27. FLOOR
 
 ```
 Type Function: INT
@@ -438,7 +438,7 @@ from numbers larger or smaller than +/- 2.14 * 10^9 no fractional part can
 be determined, because this part can also not be stored in a REAL varia-
 ble.
 ```
-### 5.30. GAMMA.
+### 5.30. GAMMA
 
 ```
 Type Function: REAL
@@ -453,7 +453,7 @@ of NEMES.
 The gamma function can be used for Integer X as replacement for the Fa-
 culty.
 ```
-### 5.31. GAUSS.
+### 5.31. GAUSS
 
 ```
 Type Function: REAL
@@ -510,7 +510,7 @@ Output INT (Greatest common divisor)
 The GCD function calculates the greatest common divisor (GCD) of A and
 B.
 ```
-### 5.34. GDF.
+### 5.34. GDF
 
 ```
 Type Function: REAL
@@ -542,7 +542,7 @@ den ratio, and GOLD (0) returns 1. GOLD (X) * GOLD (-X) is always 1. GOLD
 gative result of the quadratic equation.
 The calculation is done using the formula:
 ```
-### 5.36. HYPOT.
+### 5.36. HYPOT
 
 ```
 Type Function: REAL
@@ -681,7 +681,7 @@ variable number of inputs. However, since in some systems the MAX func-
 tion is supported only two inputs, the function MAX3 is ofered.
 Example: MAX3(1,3,2) = 3.
 ```
-### 5.44. MID3.
+### 5.44. MID3
 
 ```
 Type Function: REAL
@@ -698,7 +698,7 @@ Example: MID3(1,5,2) = 2.
 
 
 
-### 5.45. MIN3.
+### 5.45. MIN3
 
 ```
 Type Function: REAL
@@ -758,7 +758,7 @@ Output REAL (-X)
 ```
 NEGX returns the negated input value (-x).
 ```
-### 5.49. RAD.
+### 5.49. RAD
 
 ```
 Type Function: REAL
@@ -825,7 +825,7 @@ One can avoid this efect easily by using as a starting value of loop coun-
 ter which defnitely uses each time a new value, or better yet add a loop
 counter with the fnal result used as initial value.
 ```
-### 5.52. RDMDW.
+### 5.52. RDMDW
 
 ```
 Type Function: DWORD
@@ -910,7 +910,7 @@ in maximum +/-2.14*10^9. The range of ROUND is therefore limited to +/-
 2.14 * 10^9.
 Example: ROUND(3.555, 2) = 3.56
 ```
-### 5.56. SGN.
+### 5.56. SGN
 
 ```
 Type Function: INT
@@ -992,7 +992,7 @@ Output REAL (output value)
 ```
 SINH calculates the sinus Hyperbolic according the following formula:
 ```
-### 5.62. SQRTN.
+### 5.62. SQRTN
 
 ```
 Type Function: REAL
@@ -1003,7 +1003,7 @@ Output REAL (output value)
 ```
 SQRTN calculates the N-fold root of X as follows:
 ```
-### 5.63. TANC.
+### 5.63. TANC
 
 ```
 Type Function: REAL
@@ -1017,7 +1017,7 @@ with TANC(0) = 1.
 
 
 
-### 5.64. TANH.
+### 5.64. TANH
 
 ```
 Type Function: REAL
