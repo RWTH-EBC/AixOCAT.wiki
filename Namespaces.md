@@ -30,8 +30,15 @@ Example:
 `MyInt:INT;`
 
 ## Variable declarations
-Variable declarations consist of 3 - 5 columns of which 2 are optional
+Variable declarations consist of 3 - 5 columns of which 2 are optional:
+|  Column  |       |
+|---|---|
+|Variable Name|oligatory|
+|Storage Space|optional|
+|Variable Type|obligatory|
+|Variable Initialisation|optional|
+|Commentary|obligatory|
 
 Example:
 
-`MyInt: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; AT%I* &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; : INT &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; := 10 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // this is an integer variable`
+`MyInt:       AT%I*       : INT       := 10       // this is an integer variable`
