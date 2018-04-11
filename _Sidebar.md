@@ -1,4 +1,4 @@
-[Home] (https://github.com/RWTH-EBC/AixOCAT/wiki)
+[Home](https://github.com/RWTH-EBC/AixOCAT/wiki)
 * [OSCAT]
    * [BASIC]
    * [NETWORK]
