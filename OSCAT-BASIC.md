@@ -1,11 +1,30 @@
-Welcome documentation of the OSCAT BASIC Library!
-The documentation contains of the following main sections.
-* [Legal]
-* [Introduction]
-* [Data types of the OSCAT Library]
-* [Other Functions]
-* [Mathematics]
-* [Arrays]
-* [Complex Mathematics]
-* [Arithmetics wiht Double Precision]
-* []
+Welcome to the documentation of the OSCAT BASIC Library!  
+The documentation contains the following main sections.
+
+### Table of Contents
+1. [Legal]()
+1. [Introduction]()
+1. [Data types of the OSCAT Library]()
+1. [Other Functions]()
+1. [Mathematics]()
+1. [Arrays]()
+1. [Complex Mathematics]()
+1. [Arithmetics with Double Precision]()
+1. [Arithmetic Functions]()
+1. [Geometric Functions                         ]()
+1. [Vector Mathematics                          ]()
+1. [Time & Date                                 ]()
+1. [String Functions                            ]()
+1. [Memory Modules                              ]()
+1. [Pulse Generators                            ]()
+1. [Logic Modules                               ]()
+1. [Latches, Flip-Flop and Shift Register       ]()
+1. [Signal Generators                           ]()
+1. [Signal Processing                           ]()
+1. [Sensors                                     ]()
+1. [Measuring Modules                           ]()
+1. [Calculations                                ]()
+1. [Control Modules                             ]()
+1. [Device Driver                               ]()
+1. [BUFFER Management                           ]()
+1. [List Processing                             ]()
