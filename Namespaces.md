@@ -13,11 +13,18 @@ All about the naming
 |Union|U_|
 |Interface|I_|
 
+
 Example:
+
 `TYPE ST_MyDataType :
 STRUCT
 	x:REAL;
 	y:REAL;
 END_STRUCT
 END_TYPE`
+## Instances of Objects
+No prefixes (like b for Bool) are required just use camel case.
 
+Example:
+
+`MyInt:INT;`
