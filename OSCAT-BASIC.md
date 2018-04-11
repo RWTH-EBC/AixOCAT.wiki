@@ -11,7 +11,7 @@ The documentation contains the following main sections.
 1. [Complex Mathematics](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-ComplexMathematics)
 1. [Arithmetics with Double Precision](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-ArithmeticsDoublePrecision)
 1. [Arithmetic Functions](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-ArithmeticFunctions)
-1. [Geometric Functions                         ]()
+1. [Geometric Functions](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-GeometricFunctions)
 1. [Vector Mathematics                          ]()
 1. [Time & Date                                 ]()
 1. [String Functions                            ](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-StringFunctions)
