@@ -4,7 +4,7 @@ The Wiki is divided into the following main parts:
 
 | Page  | About  |
 |---|---|
-| [OSCAT](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT) | What to know when starting to work with OSCAT |
 | [Contribute to AixOCAT](https://github.com/RWTH-EBC/AixOCAT/wiki/Contribute-to-AixOCAT) | Make your own contribution to AixOCAT |
+| [OSCAT](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT) | What to know when starting to work with OSCAT |
 | [Git Workflow](https://github.com/RWTH-EBC/AixOCAT/wiki/Git-Workflow)  | How to manage working with Git and AixOCAT |
 | [How to..](https://github.com/RWTH-EBC/AixOCAT/wiki/How-to..) | Divers helpful tutorials |
