@@ -1,5 +1,5 @@
 ## 1. Legal
-
+{{TOC}}
 ### 1.1. Disclaimer
 
 ```
