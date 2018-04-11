@@ -31,10 +31,11 @@ Example:
 
 ## Variable declarations
 Variable declarations consist of 3 - 5 columns of which 2 are optional:
-|  Column  |       |
+
+|  Column  |  Use  |
 |---|---|
 |Variable Name|oligatory|
-|Storage Space|optional|
+|Storage Address|optional|
 |Variable Type|obligatory|
 |Variable Initialisation|optional|
 |Commentary|obligatory|
