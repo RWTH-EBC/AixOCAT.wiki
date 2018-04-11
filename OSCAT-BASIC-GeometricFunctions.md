@@ -1,6 +1,6 @@
 ## 10. Geometric Functions
 
-### 10.1. CIRCLE_A.
+### 10.1. CIRCLE_A
 
 ```
 Type Function
@@ -12,7 +12,7 @@ Output REAL (area of circle segment)
 CIRCLE_A calculates the area of a circle segment with the angle AX and ra-
 dius RX. If the angle is set AX = 360 so the circle area is calculated.
 ```
-### 10.2. CIRCLE_C.
+### 10.2. CIRCLE_C
 
 ```
 Type Function
@@ -40,7 +40,7 @@ CIRCLE_SEG calculates the area of a
 circle segment is enclosed by a Sektantli-
 nie and the circle.
 ```
-### 10.4. CONE_V.
+### 10.4. CONE_V
 
 ```
 Type Function
@@ -51,7 +51,7 @@ Output REAL (volume of the cone)
 ```
 KONE_V calculated the volume of a cone with the radius RX and height HX.
 ```
-### 10.5. ELLIPSE_A.
+### 10.5. ELLIPSE_A
 
 ```
 Type Function
@@ -68,7 +68,7 @@ Output REAL (area of the ellipse)
 ELLIPSE_A calculates the area of an ellipse that is defned by the radii R1
 and R2.
 ```
-### 10.6. ELLIPSE_C.
+### 10.6. ELLIPSE_C
 
 ```
 Type Function
@@ -80,7 +80,7 @@ Output REAL (circumference of the ellipse)
 ELLIPSE_C calculates the circumference of an ellipse that is defned by the
 radii R1 and R2.
 ```
-### 10.7. SPHERE_V.
+### 10.7. SPHERE_V
 
 ```
 Type Function
