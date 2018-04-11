@@ -9,7 +9,7 @@ The documentation contains the following main sections.
 1. [Mathematics](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-Mathematics)
 1. [Arrays](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-Arrays)
 1. [Complex Mathematics](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-ComplexMathematics)
-1. [Arithmetics with Double Precision]()
+1. [Arithmetics with Double Precision](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-ArithmeticsDoublePrecision)
 1. [Arithmetic Functions]()
 1. [Geometric Functions                         ]()
 1. [Vector Mathematics                          ]()
