@@ -1,6 +1,6 @@
 [Home](https://github.com/RWTH-EBC/AixOCAT/wiki)
 * [OSCAT](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT)
-   * [BASIC](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT%5CBASIC)
+   * [BASIC](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC)
    * [NETWORK](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-NETWORK)
    * [BUILDING]
    * [SUPPORT]
