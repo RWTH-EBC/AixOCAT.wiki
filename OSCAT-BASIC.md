@@ -13,7 +13,7 @@ The documentation contains the following main sections.
 1. [Arithmetic Functions](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-ArithmeticFunctions)
 1. [Geometric Functions](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-GeometricFunctions)
 1. [Vector Mathematics                          ]()
-1. [Time & Date                                 ]()
+1. [Time & Date                                 ](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-TimeDate)
 1. [String Functions                            ](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-StringFunctions)
 1. [Memory Modules                              ](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-MemoryModules)
 1. [Pulse Generators                            ](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BASIC-PulseGenerators)
