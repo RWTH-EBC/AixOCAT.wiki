@@ -1,5 +1,18 @@
-## 2. Introduction
-### 2.1. Objectives
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [2. Introduction](#2-introduction)
+	- [2.1. Objectives](#21-objectives)
+	- [2.2. Conventions](#22-conventions)
+	- [2.3. Test environment](#23-test-environment)
+	- [2.4. Global constants](#24-global-constants)
+	- [2.5. Releases](#25-releases)
+	- [2.6. Support](#26-support)
+
+<!-- /TOC -->
+
+# 2. Introduction
+
+## 2.1. Objectives
 
 ```
 OSCAT is for " Open Source Community for Automation Technology ".
@@ -38,7 +51,7 @@ the necessary accuracy, quality and functionality. At this point we refe-
 rence to the license and the disclaimer mentioned in this documentation.
 
 
-### 2.2. Conventions
+## 2.2. Conventions
 
 1. Direct modifcation in memory:
     Functions, which modify input values with pointer like _Array_Sort,
@@ -66,7 +79,7 @@ rence to the license and the disclaimer mentioned in this documentation.
     edited in application by double-clicking on the graphic symbol
     of the module. Double-clicking on the icon opens a dialog box that al-
     lows you to edit the Setup values. If a function is used multiple times,
-    so the setup values are set individually for each module. 
+    so the setup values are set individually for each module.
 	The processing by double-clicking works on
     CoDeSys exclusively in CFC. In ST, all parameters, including the se-
     tup parameters may passed in the function call. The setup parame-
@@ -99,7 +112,7 @@ les that support this procedure, as of revision 1.4 are marked "ESR-
 ready." For more information on ESR modules, see the section
 "Other functions".
 ```
-### 2.3. Test environment
+## 2.3. Test environment
 
 ```
 The OSCAT library is designed with CoDeSys and tested on diferent sys-
@@ -129,7 +142,7 @@ The test environment consists of the following systems:
 We are constantly striving OSCAT the library to also test in other test envi-
 ronments.
 ```
-### 2.4. Global constants
+## 2.4. Global constants
 
 ```
 OSCAT The library tries to avoid global variables, an attempt to be easily
@@ -184,7 +197,7 @@ length of STRING_LENGTH and can be changed globally if needed.
 LIST_LENGTH : INT := 250.
 LIST_LENGTH is by default 250 characters and sets the size of lists.
 ```
-### 2.5. Releases
+## 2.5. Releases
 
 ```
 This manual is updated by OSCAT continuously. It is recommended to dow-
@@ -194,7 +207,7 @@ nual OSCAT prepared a detailed revision history. The OSCAT revisionhistory
 lists all revisions of individual modules, with amendments and at what re-
 lease the library of this component is included.
 ```
-### 2.6. Support
+## 2.6. Support
 
 ```
 Support is given by the users in the forum
