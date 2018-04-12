@@ -1,7 +1,8 @@
-Welcome to the documentation of the OSCAT BASIC Library!
+
 The documentation contains the following main sections.
 
 ### Table of Contents
+
 1. [Legal](OSCAT-BASIC-Legal)
 1. [Introduction](OSCAT-BASIC-Introduction)
 1. [Data types of the OSCAT Library](OSCAT-BASIC-Datatypes)
