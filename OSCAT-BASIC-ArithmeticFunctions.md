@@ -6,12 +6,12 @@
 	- [9.3. F_POLY](#93-f_poly)
 	- [9.4. F_POWER](#94-f_power)
 	- [9.5. F_QUAD.](#95-f_quad)
-	- [9.6. FRMP_B](#96-f_rmpb)
-	- [9.7. FT_AVG](#97-f_tavg)
-	- [9.8. FT_MIN_MAX](#98-f_tminmax)
-	- [9.9. FT_RMP](#99-f_trmp)
-	- [9.10. LINEAR_INT](#910-linearint)
-	- [9.11. POLYNOM_INT](#911-polynomint)
+	- [9.6. FRMP_B](#96-frmp_b)
+	- [9.7. FT_AVG](#97-ft_avg)
+	- [9.8. FT_MIN_MAX](#98-ft_min_max)
+	- [9.9. FT_RMP](#99-ft_rmp)
+	- [9.10. LINEAR_INT](#910-linear_int)
+	- [9.11. POLYNOM_INT](#911-polynom_int)
 
 <!-- /TOC -->
 
