@@ -1,24 +1,24 @@
-## 9. Arithmetic Functions
+# 9. Arithmetic Functions
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
-	- [9. Arithmetic Functions](#9-arithmetic-functions)
-		- [9.1. F_LIN](#91-flin)
-		- [9.2. F_LIN2](#92-flin2)
-		- [9.3. F_POLY](#93-fpoly)
-		- [9.4. F_POWER](#94-fpower)
-		- [9.5. F_QUAD.](#95-fquad)
-		- [9.6. FRMP_B](#96-frmpb)
-		- [9.7. FT_AVG](#97-ftavg)
-		- [9.8. FT_MIN_MAX](#98-ftminmax)
-		- [9.9. FT_RMP](#99-ftrmp)
-		- [9.10. LINEAR_INT](#910-linearint)
-		- [9.11. POLYNOM_INT](#911-polynomint)
+- [9. Arithmetic Functions](#9-arithmetic-functions)
+	- [9.1. F_LIN](#91-flin)
+	- [9.2. F_LIN2](#92-flin2)
+	- [9.3. F_POLY](#93-fpoly)
+	- [9.4. F_POWER](#94-fpower)
+	- [9.5. F_QUAD.](#95-fquad)
+	- [9.6. FRMP_B](#96-frmpb)
+	- [9.7. FT_AVG](#97-ftavg)
+	- [9.8. FT_MIN_MAX](#98-ftminmax)
+	- [9.9. FT_RMP](#99-ftrmp)
+	- [9.10. LINEAR_INT](#910-linearint)
+	- [9.11. POLYNOM_INT](#911-polynomint)
+- [test123](#test123)
 
 <!-- /TOC -->
 
 
-
-### 9.1. F_LIN
+## 9.1. F_LIN
 
 ```
 Type Function: REAL
@@ -31,7 +31,7 @@ Output REAL (F_LIN = A*X + B)
 The function F_LIN returns the Y value of a linear equation.
 F_LIN = A*X + B
 ```
-### 9.2. F_LIN2
+## 9.2. F_LIN2
 
 ```
 Type Function: REAL
@@ -49,7 +49,7 @@ points (X1, Y1, X2, Y2).
 
 
 
-### 9.3. F_POLY
+## 9.3. F_POLY
 
 ```
 Type Function: REAL
@@ -61,7 +61,7 @@ Output REAL (result of the polynomial equation)
 F_POLY calculates a polynomial of 7th degree.
 F_POLY = C[0] + C[1] * X^1 + C[2] * X^2 + .C[7] * X^7
 ```
-### 9.4. F_POWER
+## 9.4. F_POWER
 
 ```
 Type Function: REAL
@@ -74,7 +74,7 @@ Output REAL (result of the equation F_POWER = A * X^N)
 F_Power calculate the power function according to the equation F_POWER
 = A * Xn.
 ```
-### 9.5. F_QUAD.
+## 9.5. F_QUAD.
 
 ```
 Type Function: REAL
@@ -89,7 +89,7 @@ Output REAL (F_QUAD = A * X² + B * X + C)
 F_QUAD calculates the result of a quadratic equation using the formula
 f_QUAD = A * X ² + B * X + C.
 ```
-### 9.6. FRMP_B
+## 9.6. FRMP_B
 
 ```
 Type Function: BYTE
@@ -107,7 +107,7 @@ ramp 0  255 and TD is the elapsed time. If DIR = TRUE, a rising ramp is
 calculated and if DIR = FALSE a falling edge. With the start value an edge
 can be calculated from any starting point.
 ```
-### 9.7. FT_AVG
+## 9.7. FT_AVG
 
 ```
 Type Function module
@@ -135,7 +135,7 @@ The following example reads SH_1 once a second the input value Signal_In
 and passes these values once per second to FT_AVG, which then forms out
 of the last 8 values the mean value.
 ```
-### 9.8. FT_MIN_MAX
+## 9.8. FT_MIN_MAX
 
 ```
 Type Function module
@@ -152,7 +152,7 @@ FT_MIN_MAX stores the minimum and maximum value of an input signal
 IN and provides these two values at the outputs of MN and MX until clea-
 red by a reset. A reset sets MN and MX on the reset applied input values.
 ```
-### 9.9. FT_RMP
+## 9.9. FT_RMP
 
 ```
 Type Function module
@@ -189,7 +189,7 @@ available. The module is only active when the input RMP = TRUE.
 The following chart shows the profle of the output as a function of an in-
 put signal:
 ```
-### 9.10. LINEAR_INT
+## 9.10. LINEAR_INT
 
 ```
 Type Function
@@ -225,7 +225,7 @@ LINEAR_INT (30.0, example, 4) = 20.0344;
 LINEAR_INT (66.41, example, 4) = 55.54229;
 LINEAR_INT (66.41, example, 4) = 55.54229;
 ```
-### 9.11. POLYNOM_INT
+## 9.11. POLYNOM_INT
 
 ```
 Type Function
@@ -275,3 +275,5 @@ clearly, the overshoot of the polygon with respect to a linear interpolation
 can be seen. Green = input X, Red = linear interpolation, Blue = polynomi-
 al interpolation.
 ```
+
+#test123
