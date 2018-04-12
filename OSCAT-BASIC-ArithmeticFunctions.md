@@ -1,6 +1,7 @@
+## 9. Arithmetic Functions
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
-	- [9. Arithmetic Functions.](#9-arithmetic-functions)
+	- [9. Arithmetic Functions](#9-arithmetic-functions)
 		- [9.1. F_LIN](#91-flin)
 		- [9.2. F_LIN2](#92-flin2)
 		- [9.3. F_POLY](#93-fpoly)
@@ -14,8 +15,6 @@
 		- [9.11. POLYNOM_INT](#911-polynomint)
 
 <!-- /TOC -->
-
-## 9. Arithmetic Functions.
 
 
 
