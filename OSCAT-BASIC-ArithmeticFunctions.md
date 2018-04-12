@@ -1,18 +1,18 @@
-## 9. Arithmetic Functions
+# 9. Arithmetic Functions
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
-	- [9. Arithmetic Functions](#9-arithmetic-functions)
-		- [9.1. F_LIN](#91-flin)
-		- [9.2. F_LIN2](#92-flin2)
-		- [9.3. F_POLY](#93-fpoly)
-		- [9.4. F_POWER](#94-fpower)
-		- [9.5. F_QUAD.](#95-fquad)
-		- [9.6. FRMP_B](#96-frmpb)
-		- [9.7. FT_AVG](#97-ftavg)
-		- [9.8. FT_MIN_MAX](#98-ftminmax)
-		- [9.9. FT_RMP](#99-ftrmp)
-		- [9.10. LINEAR_INT](#910-linearint)
-		- [9.11. POLYNOM_INT](#911-polynomint)
+- [9. Arithmetic Functions](#9-arithmetic-functions)
+	- [9.1. F_LIN](#91-flin)
+	- [9.2. F_LIN2](#92-flin2)
+	- [9.3. F_POLY](#93-fpoly)
+	- [9.4. F_POWER](#94-fpower)
+	- [9.5. F_QUAD.](#95-fquad)
+	- [9.6. FRMP_B](#96-frmpb)
+	- [9.7. FT_AVG](#97-ftavg)
+	- [9.8. FT_MIN_MAX](#98-ftminmax)
+	- [9.9. FT_RMP](#99-ftrmp)
+	- [9.10. LINEAR_INT](#910-linearint)
+	- [9.11. POLYNOM_INT](#911-polynomint)
 
 <!-- /TOC -->
 
