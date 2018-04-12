@@ -1,6 +1,8 @@
-## 12. Time & Date
 
-### 12.1. Introduction
+
+# 12. Time & Date
+
+## 12.1. Introduction
 
 ```
 The time and date functions of the library OSCAT depend on the target
@@ -18,7 +20,7 @@ ISO8601 (international standard for numeric date functions). Here, for ex-
 ample, the implementation of the days with 1 = Monday and 7 = Sunday
 is prescribed.
 ```
-### 12.2. CALENDAR_CALC
+## 12.2. CALENDAR_CALC
 
 ```
 Type Function module
@@ -65,7 +67,7 @@ amples, see the description of the data type HOLIDAY_DATA. This array of
 HOLIDAY_DATA must be defned outside of the module and be pre-assi-
 gned as a variable with the holiday dates.
 ```
-### 12.3. DATE_ADD
+## 12.3. DATE_ADD
 
 ```
 Type Function
@@ -94,7 +96,7 @@ Example: DATE_ADD(1.1.2007,3,1,-1,-2) = 11/12/2005
 adds additional 3 days and 1 week and then draws 1 month
 and 2 years from.
 ```
-### 12.4. DAY_OF_DATE
+## 12.4. DAY_OF_DATE
 
 ```
 Type Function: DINT
@@ -106,7 +108,7 @@ The function calculates the DAY_OF_DATE day since 1.1.1970. The result of
 the function is of type DINT because the entire DATE Range Includes
 49,710 days.
 ```
-### 12.5. DAY_OF_MONTH
+## 12.5. DAY_OF_MONTH
 
 ```
 Type Function: INT
@@ -122,7 +124,7 @@ Output INT (day in month of input date)
 The DAY_OF_MONTH function calculates the day of the month from the in-
 put date IDATE.
 ```
-### 12.6. DAY_OF_WEEK
+## 12.6. DAY_OF_WEEK
 
 ```
 Type Function: INT
@@ -136,7 +138,7 @@ Monday = 1  Sunday = 7 The calculation is done in accordance with
 ISO8601.
 Example: DAY_OF_WEEK(D#2007-1-8) = 1
 ```
-### 12.7. DAY_OF_YEAR
+## 12.7. DAY_OF_YEAR
 
 ```
 Type Function: INT
@@ -155,7 +157,7 @@ calendar. The function is defned for the years 1970 - 2099.
 Example: DAY_OF_YEAR(31.12.2007) = 365
 DAY_OF_YEAR(31.12.2008) = 366
 ```
-### 12.8. DAY_TO_TIME
+## 12.8. DAY_TO_TIME
 
 ```
 Type Function: TIME
@@ -167,7 +169,7 @@ The function DAY_TO_TIME calculates a value (TIME) from the input value
 in days as REAL.
 Example: DAY_TO_TIME(1.1) = T#26h24m
 ```
-### 12.9. DAYS_DELTA
+## 12.9. DAYS_DELTA
 
 ```
 Type Function: DINT
@@ -186,7 +188,7 @@ Includes 49,710 days.
 
 
 
-### 12.10. DAYS_IN_MONTH
+## 12.10. DAYS_IN_MONTH
 
 ```
 Type Function: INT
@@ -197,7 +199,7 @@ Output INT (number of days of current month)
 The days_in_month function calculates the number of days in the current
 month.
 ```
-### 12.11. DAYS_IN_YEAR
+## 12.11. DAYS_IN_YEAR
 
 ```
 Type Function: INT
@@ -208,7 +210,7 @@ Output INT (number of days in the current year)
 The DAYS_IN_YEAR function calculates the number of days in the current
 year.
 ```
-## 12.12. DCF77
+# 12.12. DCF77
 
 ```
 Type Function module
@@ -270,7 +272,7 @@ Clock can be used. It must be ensured, that the DCF77 is called only if a
 valid time is already present in SDT, the DCF77 reads this value only once
 in the frst cycle, or at any time when the SET input is set to TRUE.
 ```
-## 12.13. DT2_TO_SDT
+# 12.13. DT2_TO_SDT
 
 ```
 Type Function: BOOL
@@ -294,7 +296,7 @@ tral Europe at 02:00, at 01:00 in England and Greece at 04:00. By using
 the world time calculation of daylight saving time for all European time zo-
 nes is calculated correctly.
 ```
-## 12.14. DT2_TO_SDT
+# 12.14. DT2_TO_SDT
 
 ```
 Type Function: SDT
@@ -309,7 +311,7 @@ Output SDT (Structured date time value of type SDT)
 DT2_TO_SDT converts a date and time of day to day in a structured date
 type SDT.
 ```
-## 12.15. DT_TO_SDT
+# 12.15. DT_TO_SDT
 
 ```
 Type Function: SDT
@@ -319,7 +321,7 @@ Output SDT (Structured date time value of type SDT)
 ```
 DT_TO_SDT converts a date value into a structured date day of type SDT.
 ```
-## 12.16. EASTER
+# 12.16. EASTER
 
 ```
 Type Function: DATE
@@ -333,7 +335,7 @@ the case that Easter is known for a year, these holidays can also be deter-
 mined easily. EASTER is also used in the module HOLIDAY to calculate holi-
 days.
 ```
-## 12.17. EVENTS
+# 12.17. EVENTS
 
 ```
 Type Function module
@@ -369,7 +371,7 @@ xed date USE = 0 means it is not active.
 (NAME: = 'Operation Holiday' DAY: = 1, MONTH = 8, USE: = 31) defnes an
 event with a duration of 31 days.
 ```
-## 12.18. HOLIDAY
+# 12.18. HOLIDAY
 
 ```
 Type Function module
@@ -403,7 +405,7 @@ be expanded or adapted.
 In the external array HOLIDAYS up to 30 holidays can be defned. Examp-
 les are located in the description of the data type HOLYDAY_DATA.
 ```
-## 12.19. HOUR
+# 12.19. HOUR
 
 ```
 Type Function: INT
@@ -417,7 +419,7 @@ Output INT (current hour)
 The HOUR function extracts the current hour of the day.
 Example: HOUR(22:55:13) = 22
 ```
-## 12.20. HOUR_OF_DT
+# 12.20. HOUR_OF_DT
 
 ```
 Type Function: INT
@@ -428,7 +430,7 @@ Output INT (current hour)
 HOUR_OF_DT extracts the hour from a current DT value.
 HOUR_OF_DT(DT#2008-6-6-10:22:20) = 10
 ```
-## 12.21. HOUR_TO_TIME
+# 12.21. HOUR_TO_TIME
 
 ```
 Type Function: TIME
@@ -440,7 +442,7 @@ The function HOUR_TO_TIME calculates a time value (TIME) from the input
 value in hours as REAL.
 Example: HOUR_TO_TIME(1.1) = T#1h6m
 ```
-## 12.22. HOUR_TO_TOD
+# 12.22. HOUR_TO_TOD
 
 ```
 Type Function: TIME
@@ -457,7 +459,7 @@ The function HOUR_TO_TOD calculate a time of day (TIMEOFDAY) from the
 input value in hours as REAL.
 Example: HOUR_TO_TOD(12.1) = 12:06:00
 ```
-## 12.23. JD2000
+# 12.23. JD2000
 
 ```
 Type Function: REAL
@@ -475,7 +477,7 @@ can not be represented correctly with the data type REAL. The function
 counts the JD2000 Julian days since 1/1/2000 12:00 pm and can present a
 current date in the data type REAL.
 ```
-## 12.24. LEAP_DAY
+# 12.24. LEAP_DAY
 
 ```
 Type Function: BOOL
@@ -493,7 +495,7 @@ range of dates according to IEC61131-3 extends only to the year 2106 this
 correction will be omitted.
 Example: LEAP_DAY(D#2004-02-29) = TRUE
 ```
-## 12.25. LEAP_OF_DATE
+# 12.25. LEAP_OF_DATE
 
 ```
 Type Function: BOOL
@@ -510,7 +512,7 @@ However, since the range of dates according to IEC61131-3 extends only
 to the year 2106 this correction will be omitted.
 Example: LEAP_OF_YEAR(D#2004-01-12) = TRUE
 
-## 12.26. LEAP_YEAR
+# 12.26. LEAP_YEAR
 
 ```
 Type Function: BOOL
@@ -527,7 +529,7 @@ since the range of dates according to IEC61131-3 extends only to the year
 
 
 
-## 12.27. LTIME_TO_UTC
+# 12.27. LTIME_TO_UTC
 
 ```
 Type Function: DATE_TIME
@@ -545,7 +547,7 @@ Note: The summer time is not regulated the same in all countries. The
 function assumes that in addition to summer time a further hour is added
 to ofset.
 ```
-## 12.28. MINUTE
+# 12.28. MINUTE
 
 ```
 Type Function: INT
@@ -556,7 +558,7 @@ Output INT (current minute)
 The MINUTE function extracts the current minute of the day.
 Example: MINUTE(22:55:13) = 55
 ```
-## 12.29. MINUTE_OF_DT
+# 12.29. MINUTE_OF_DT
 
 ```
 Type Function: INT
@@ -572,7 +574,7 @@ Output INT (current minute)
 MINUTE_OF_DT extracts the current minute from a DT value.
 MINUTE_OF_DT(DT#2008-6-6-10:22:20) = 22
 ```
-## 12.30. MINUTE_TO_TIME
+# 12.30. MINUTE_TO_TIME
 
 ```
 Type Function: TIME
@@ -584,7 +586,7 @@ The function MINUTE_TO_TIME calculates a time value (TIME) from the in-
 put in minutes as REAL.
 Example: MINUTE_TO_TIME(122.5) = T#2h2m30s
 ```
-## 12.31. MONTH_BEGIN
+# 12.31. MONTH_BEGIN
 
 ```
 Type Function: DATE
@@ -599,7 +601,7 @@ MONTH_BEGIN(D#2008-2-13) = D#2008-2-1
 
 
 
-## 12.32. MONTH_END
+# 12.32. MONTH_END
 
 ```
 Type Function: DATE
@@ -611,7 +613,7 @@ MONTH_END calculates the date of the last day of the current month and
 current year.
 MONTH_END(D#2008-2-13) = D#2008-2-29
 ```
-## 12.33. MONTH_OF_DATE
+# 12.33. MONTH_OF_DATE
 
 ```
 Type Function: INT
@@ -624,7 +626,7 @@ put date IDATE.
 Example: MONTH_OF_DATE(D#2007-12-31) = 12
 MONTH_OF_DATE(D#2006-1-1) = 1
 ```
-## 12.34. MULTIME
+# 12.34. MULTIME
 
 ```
 Type Function: TIME
@@ -639,7 +641,7 @@ Output TIME (result input time multiplied by M)
 The MULTIME function multiplies a time value with a multiplier.
 Example: MULTIME(T#1h10m, 2.5) = T#2h55m
 ```
-## 12.35. PERIOD
+# 12.35. PERIOD
 
 ```
 Type Function: BOOL
@@ -662,7 +664,7 @@ year.
 PERIOD (10/1/2001, 11/11/2007, 31/03/2001) returns TRUE, because the
 test date within the period from 10/1 - 3/31 content.
 ```
-## 12.36. PERIOD2
+# 12.36. PERIOD2
 
 ```
 Type Function: BOOL
@@ -686,7 +688,7 @@ The individual periods need not be present sorted. PERIOD2 can be used
 to defne holiday or vacation time. PERIOD2 reviews not repeated periods,
 but tests yearly repeated periods.
 ```
-## 12.37. REFRACTION
+# 12.37. REFRACTION
 
 ```
 Type Function: REAL
@@ -714,7 +716,7 @@ fraction remains constant at 0.744 degrees.
 
 
 
-## 12.38. RTC_2
+# 12.38. RTC_2
 
 ```
 Type Function module
@@ -751,7 +753,7 @@ The following example when starting the system time is taken.
 
 
 
-## 12.39. RTC_MS
+# 12.39. RTC_MS
 
 ```
 Type Function module
@@ -770,7 +772,7 @@ The output XMS counts every second 0-999 and begins with the next se-
 cond again at 0. The accuracy of the clock depends on the millisecond Ti-
 mer of the PLC.
 ```
-## 12.40. SDT_TO_DATE
+# 12.40. SDT_TO_DATE
 
 ```
 Type Function: DATE
@@ -783,7 +785,7 @@ Output DATE (Date value)
 ```
 SDT_TO_DATE produces a date value of a structured date-time value
 ```
-## 12.41. SDT_TO_DT
+# 12.41. SDT_TO_DT
 
 ```
 Type Position: DT
@@ -793,7 +795,7 @@ Output DT (date-time value)
 ```
 SDT_TO_DT generates a date-time value of a structured date-time value
 ```
-## 12.42. SDT_TO_TOD
+# 12.42. SDT_TO_TOD
 
 ```
 Type Function: TOD
@@ -803,7 +805,7 @@ Output TOD (time of day)
 ```
 SDT_TO_TOD produces a time of day of a structured date-time value.
 ```
-## 12.43. SECOND
+# 12.43. SECOND
 
 ```
 Type Function: REAL
@@ -817,7 +819,7 @@ Example: SECOND(22:10:12.331) = 12.331
 
 
 
-## 12.44. SECOND_OF_DT
+# 12.44. SECOND_OF_DT
 
 ```
 Type Function: INT
@@ -828,7 +830,7 @@ Output INT (current second)
 SECOND_OF_DT extracts the second from a current DT value.
 SECOND_OF_DT(DT#2008-6-6-10:22:20) = 20
 ```
-## 12.45. SECOND_TO_TIME
+# 12.45. SECOND_TO_TIME
 
 ```
 Type Function: TIME
@@ -840,7 +842,7 @@ The function SECOND_TO_TIME calculates a value (TIME) from the input
 value in seconds as a REAL.
 Example: SECOND_TO_TIME(63.123) = T#1m3s123ms
 ```
-## 12.46. SET_DATE
+# 12.46. SET_DATE
 
 ```
 Type Function: DATE
@@ -864,7 +866,7 @@ month always gives a date in relation to January. An invalid month (month
 Example: SET_DATE(2007,1,365) = 31.12.2007
 Example: SET_DATE(2007, 1, 22) = 22.1.2007
 ```
-## 12.47. SET_DT
+# 12.47. SET_DT
 
 ```
 Type Function: DATE_TIME
@@ -884,7 +886,7 @@ Example: Set_DT(2007, 1, 22, 13, 10, 22) = DT#2007-1-22-13:10:22
 
 
 
-## 12.48. SET_TOD
+# 12.48. SET_TOD
 
 ```
 Type Function: TOD
@@ -898,7 +900,7 @@ The function SET_TOD calculates a time of day (TOD) from the input va-
 lues, hours, minutes and seconds.
 Example: Set_TOD(13, 10, 22.33) = 13:10:22.330
 ```
-## 12.49. SUN_MIDDAY
+# 12.49. SUN_MIDDAY
 
 ```
 Type Function
@@ -911,7 +913,7 @@ The function SUN_MIDDAY calculates at what time the sun is exactly in the
 south, depending on the date. The calculation is done in UTC (Universal
 Time).
 ```
-## 12.50. SUN_POS
+# 12.50. SUN_POS
 
 ```
 Type Function module
@@ -946,7 +948,7 @@ ver on the Earth sees the sun in a, by the refraction raised position, of the
 horizon, which will cause the sun is shining already, but it is still slightly
 below the horizon.
 ```
-## 12.51. SUN_TIME
+# 12.51. SUN_TIME
 
 ```
 Type Function module
@@ -1021,7 +1023,7 @@ following websites:
 http://www.calsky.com/cs.cgi
 http://lexikon.astronomie.info/java/sunmoon/
 ```
-## 12.52. TIME CHECK
+# 12.52. TIME CHECK
 
 ```
 Type Function: BOOL
@@ -1045,7 +1047,7 @@ START < STOP : TD >= START AND TD < STOP
 ```
 START > STOP : TD >= START OR TD < STOP
 ```
-## 12.53. UTC_TO_LTIME
+# 12.53. UTC_TO_LTIME
 
 ```
 Type Function module
@@ -1065,7 +1067,7 @@ The following example an application for a WAGO 750-841 CPU is shown.
 The reading of the internal clock is done by the manufacturer SYSRTCGET-
 TIME routine. The PLC clock must be in this case set to UTC.
 ```
-## 12.54. WORK_WEEK
+# 12.54. WORK_WEEK
 
 ```
 Type Function: INT
@@ -1088,7 +1090,7 @@ As the work week (Work Week ) International is not always used consis-
 tent, before the application of the function is to clarify, whether the work
 week according to ISO8601 is desired in the desired application function.
 ```
-## 12.55. YEAR_BEGIN
+# 12.55. YEAR_BEGIN
 
 ```
 Type Function: DATE
@@ -1098,7 +1100,7 @@ Output DATE (date of 1 January of the year)
 ```
 YEAR_BEGIN calculate the date of the frst January for the year Y.
 ```
-## 12.56. YEAR_END
+# 12.56. YEAR_END
 
 ```
 Type Function: DATE
@@ -1111,7 +1113,7 @@ YEAR_END calculates '31 December in the year Y.
 
 
 
-### 12.57. YEAR_OF_DATE
+## 12.57. YEAR_OF_DATE
 
 ```
 Type Function: INT

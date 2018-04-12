@@ -1,4 +1,6 @@
-## 3. Data types of the OSCAT Library
+
+
+# 3. Data types of the OSCAT Library
 
 ```
 Die OSCAT Bibliothek defniert neben den Standard Datentypen weitere
@@ -7,7 +9,7 @@ aber jederzeit von Anwender für eigene Deklarationen verwendet werden.
 Ein Löschen oder verändern von Datentypen kann dazu führen das Teile
 der Bibliothek sich nicht mehr kompilieren lassen.
 ```
-### 3.1. CALENDAR
+## 3.1. CALENDAR
 
 ```
 A variable type CALENDAR can be used for to provide modul wide calendar
@@ -49,14 +51,14 @@ zon
 *.HOLY_NAME : STRING (30) Name of the holiday
 *.WORK_WEEK: _ INT current work week
 ```
-### 3.2. COMPLEX
+## 3.2. COMPLEX
 
 ```
 The COMPLEX structure can present complex numbers.
 *.RE ( Real part of a complex number)
 *.IM Imaginary part of a complex number)
 ```
-### 3.3. CONSTANTS_LANGUAGE.
+## 3.3. CONSTANTS_LANGUAGE.
 
 ```
 This structure defnes diferent languages as String Constants. The varia-
@@ -94,7 +96,7 @@ ovember','December',
 'N','NNE','NO','ENE','O','OSO','SO','SSO','S','SSW','SW','WSW'
 'W','WNW','NW','NW';
 ```
-### 3.4. CONSTANTS_LOCATION
+## 3.4. CONSTANTS_LOCATION
 
 ```
 This structure defnes location-dependent constants. The variable LOCATI-
@@ -106,7 +108,7 @@ ON of the global variable list places it in the library.
 *.LANGUAGE : ARRAY[15] of INT := 2,2,3,2,2;
 for each location, the language is defned.
 ```
-### 3.5. CONSTANTS_MATH
+## 3.5. CONSTANTS_MATH
 
 ```
 This structure defnes mathematical constants. The variable MATH from
@@ -127,7 +129,7 @@ the global variables list places it in the library.
 *.SQ2: REAL:= 1.4142135623731 Root of 2
 *.FACTS: ARRAY[012] of DINT Faculties 0-12
 ```
-### 3.6. CONSTANTS_PHYS
+## 3.6. CONSTANTS_PHYS
 
 ```
 This structure defnes physical constants. The structure PHYS of the global
@@ -139,7 +141,7 @@ variable list places it in the library.
 *.RU: REAL:= 8.314472 Universal gas constant in J / (mol * K)
 *.PN: REAL:= 101325 Normal pressure Pa
 ```
-### 3.7. CONSTANTS_SETUP
+## 3.7. CONSTANTS_SETUP
 
 ```
 This structure defnes location-dependent constants. The variable SETUP
@@ -158,7 +160,7 @@ year eg is the day 31 + 1
 
 
 
-### 3.8. ESR_DATA
+## 3.8. ESR_DATA
 
 ```
 The structure ESR_DATA is used for Error and Status Reporting modules.
@@ -168,14 +170,14 @@ The structure ESR_DATA is used for Error and Status Reporting modules.
 *.TS : TIME Timestamp in milliseconds
 *.DATA : ARRAY[07] OF BYTE Data packet
 ```
-### 3.9. FRACTION
+## 3.9. FRACTION
 
 ```
 The data type FRACTION can be used to represent a fraction.
 *.NUMERATOR : INT Numerator of the fraction (numerator)
 *.DENOMINATOR : INT Denominator of the fraction (Denumerator)
 ```
-### 3.10. HOLIDAY_DATA
+## 3.10. HOLIDAY_DATA
 
 ```
 The structure HOLIDAY_DATA is used to defne and describe holidays.
@@ -314,7 +316,7 @@ HOLIDAY_DE: ARRAY [029] OF HOLIDAY_DATA:= (name:= 'New Year', day:= 1, month:= 1
 (Name:= '1. Christmas Day', day:= 25, month:= 12, use:= 1)
 (Name:= '2. Stephen day', day:= 26, month:= 12, use:= 1); *)
 ```
-### 3.11. REAL2.
+## 3.11. REAL2.
 
 ```
 The structure of REAL2 simulates on systems without LREAL a foating
@@ -323,7 +325,7 @@ functions.
 *.R1 : REAL Roughly double the number of
 *. RX: REAL Fine part of the double number
 ```
-### 3.12. SDT.
+## 3.12. SDT.
 
 ```
 The structure for SDT defnes a structured time-date format.
@@ -341,7 +343,7 @@ WEE *. KDAY: INT Week (1 = Monday, 7 = Sunday)
 ```
 *. MS: INT Milliseconds
 ```
-### 3.13. TIMER_EVENT
+## 3.13. TIMER_EVENT
 
 ```
 The structure TIMER_EVENT defnes and stores defaults for timers and
@@ -355,7 +357,7 @@ events.
 *.LOR : BYTE Logical OR
 *.LAST : DT last activity of the event
 ```
-### 3.14. VECTOR_3.
+## 3.14. VECTOR_3.
 
 ```
 The Structure VECTOR_3 stores the three vectors of a three-dimensional
@@ -364,4 +366,3 @@ vector space.
 *.Y : REAL Component in Y - direction
 *.Z : REAL Component in Z - direction
 ```
-

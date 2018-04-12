@@ -1,4 +1,3 @@
-# 9. Arithmetic Functions
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
 - [9. Arithmetic Functions](#9-arithmetic-functions)
@@ -13,9 +12,11 @@
 	- [9.9. FT_RMP](#99-ftrmp)
 	- [9.10. LINEAR_INT](#910-linearint)
 	- [9.11. POLYNOM_INT](#911-polynomint)
-- [test123](#test123)
 
 <!-- /TOC -->
+
+# 9. Arithmetic Functions
+
 
 
 ## 9.1. F_LIN
@@ -275,5 +276,3 @@ clearly, the overshoot of the polygon with respect to a linear interpolation
 can be seen. Green = input X, Red = linear interpolation, Blue = polynomi-
 al interpolation.
 ```
-
-#test123

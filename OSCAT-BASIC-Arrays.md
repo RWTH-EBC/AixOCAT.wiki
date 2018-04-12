@@ -1,6 +1,8 @@
-## 6. Arrays
 
-### 6.1. _ARRAY_ABS
+
+# 6. Arrays
+
+## 6.1. _ARRAY_ABS
 
 ```
 Type Function: BOOL
@@ -24,7 +26,7 @@ mory is required and no surrender values must be copied.
 Call: _ARRAY_ABS(ADR(bigarray), SIZEOF(bigarray))
 Example: [0,-2,3,-1-5] is converted to [0,2,3,1,5]
 ```
-### 6.2. _ARRAY_ADD
+## 6.2. _ARRAY_ADD
 
 ```
 Type Function: BOOL
@@ -53,7 +55,7 @@ Call: _ARRAY_ADD(ADR(bigarray), SIZEOF(bigarray), X)
 Example: [0,-2,3,-1-5] [0,-2,3,-1-5], X = 3 is converted into
 [3,1,6,2,-2]
 ```
-### 6.3. _ARRAY_INIT
+## 6.3. _ARRAY_INIT
 
 ```
 Type Function: BOOL
@@ -79,7 +81,7 @@ initialized bigarray with 0.
 
 
 
-### 6.4. _ARRAY_MEDIAN
+## 6.4. _ARRAY_MEDIAN
 
 ```
 Type Function: REAL
@@ -111,7 +113,7 @@ sorted in memory (0, 1, 4, 7, 12).
 If the array contains an even number of elements the median is the avera-
 ge of the two middle values of the array.
 ```
-### 6.5. _ARRAY_MUL
+## 6.5. _ARRAY_MUL
 
 ```
 Type Function: BOOL
@@ -139,7 +141,7 @@ mory is required and no surrender values must be copied.
 Call: _ARRAY_MUL(ADR(bigarray), SIZEOF(bigarray), X)
 Example: [0,-2,3,-1-5], X = 3 is converted into [0, -6,9,-3,-15]
 ```
-### 6.6. _ARRAY_SHUFFLE
+## 6.6. _ARRAY_SHUFFLE
 
 ```
 Type Function: BOOL
@@ -177,7 +179,7 @@ Results: (5,0,3,9,7,2,1,8,4,6)
 The result is not repeatable, the function returns after each call or even re-
 start a new order.
 ```
-### 6.7. _ARRAY_SORT
+## 6.7. _ARRAY_SORT
 
 ```
 Type Function: BOOL
@@ -201,7 +203,7 @@ Example: _ARRAY_SHUFFLE (ADRs(bigarray), SIZEOF(bigarray))
 
 
 
-### 6.8. ARRAY_AVG
+## 6.8. ARRAY_AVG
 
 ```
 Type Function: REAL
@@ -223,7 +225,7 @@ This type of processing arrays is very efcient because no additional me-
 mory is required and no surrender values must be copied.
 Example: ARRAY_AVG(ADR(bigarray), SIZEOF (bigarray))
 ```
-### 6.9. ARRAY_GAV
+## 6.9. ARRAY_GAV
 
 ```
 Type Function: REAL
@@ -250,7 +252,7 @@ This type of processing arrays is very efcient because no additional me-
 mory is required and no surrender values must be copied.
 Example: ARRAY_GAV(ADR(bigarray), SIZEOF(bigarray))
 ```
-### 6.10. ARRAY_HAV.
+## 6.10. ARRAY_HAV.
 
 ```
 Type Function: REAL
@@ -272,7 +274,7 @@ This type of processing arrays is very efcient because no additional me-
 mory is required and no surrender values must be copied.
 Example: ARRAY_HAV(ADR(bigarray), SIZEOF (bigarray))
 ```
-### 6.11. ARRAY_MAX
+## 6.11. ARRAY_MAX
 
 ```
 Type Function: REAL
@@ -299,7 +301,7 @@ This type of processing arrays is very efcient because no additional me-
 mory is required and no surrender values must be copied.
 Example: ARRAY_MAX(ADR(bigarray), SIZEOF(bigarray))
 ```
-### 6.12. ARRAY_MIN
+## 6.12. ARRAY_MIN
 
 ```
 Type Function: REAL
@@ -326,7 +328,7 @@ This type of processing arrays is very efcient because no additional me-
 mory is required and no surrender values must be copied.
 Example: ARRAY_MIN(ADR(bigarray), SIZEOF(bigarray))
 ```
-### 6.13. ARRAY_SDV
+## 6.13. ARRAY_SDV
 
 ```
 Type Function: REAL
@@ -348,7 +350,7 @@ This type of processing arrays is very efcient because no additional me-
 mory is required and no surrender values must be copied.
 Example: ARRAY_SDV(ADR(bigarray), SIZEOF(bigarray))
 ```
-### 6.14. ARRAY_SPR
+## 6.14. ARRAY_SPR
 
 ```
 Type Function: REAL
@@ -375,7 +377,7 @@ mory is required and no surrender values must be copied.
 Example: ARRAY_SPR(ADR(bigarray), SIZEOF(bigarray)) =
 maximumvalue(bigarray) - minimalvalue(bigarray)
 ```
-### 6.15. ARRAY_SUM
+## 6.15. ARRAY_SUM
 
 ```
 Type Function: REAL
@@ -402,7 +404,7 @@ mory is required and no surrender values must be copied.
 ```
 Example: ARRAY_SUM(ADR(bigarray), SIZEOF(bigarray))
 ```
-### 6.16. ARRAY_TREND
+## 6.16. ARRAY_TREND
 
 ```
 Type Function: REAL
@@ -426,7 +428,7 @@ of the lower half of the values of the array from the average of the values
 of the upper half of the array.
 Example: [fuzzy] ARRAY_AVG(ADR(bigarray), SIZEOF (bigarray))
 ```
-### 6.17. ARRAY_VAR
+## 6.17. ARRAY_VAR
 
 ```
 Type Function: REAL
@@ -451,7 +453,7 @@ This type of processing arrays is very efcient because no additional me-
 mory is required and no surrender values must be copied.
 Example: ARRAY_VAR(ADR(bigarray), SIZEOF(bigarray))
 ```
-### 6.18. IS_SORTED
+## 6.18. IS_SORTED
 
 ```
 Type Function: BOOL
