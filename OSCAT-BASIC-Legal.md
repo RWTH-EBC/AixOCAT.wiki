@@ -1,3 +1,8 @@
+
+
+
+# 1. Legal
+
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
 - [1. Legal](#1-legal)
@@ -8,9 +13,6 @@
 	- [1.5. Other](#15-other)
 
 <!-- /TOC -->
-
-
-# 1. Legal
 
 ## 1.1. Disclaimer
 
