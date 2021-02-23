@@ -4,8 +4,3 @@
    * [NETWORK](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-NETWORK)
    * [BUILDING](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BUILDING)
    * [SUPPORT](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-SUPPORT)
-* [xCAT]
-   * [BASIC]
-   * [NETWORK]
-   * [BUILDING]
-   * [SUPPORT]
