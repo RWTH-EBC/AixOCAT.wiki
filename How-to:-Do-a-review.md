@@ -9,8 +9,9 @@
 
 # What might be helpful?
 
-## Useful link
-[How to do a review on GitHub](https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request)
+## Useful links
+* [How to do a review on GitHub](https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request)
+* [Code review - Features](https://github.com/features/code-review/)
 
 ## List of Changed Files
 Open a (Windows) shell in the folder of your local repository:
