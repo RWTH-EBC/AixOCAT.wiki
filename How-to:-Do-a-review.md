@@ -1,47 +1,16 @@
 # Check List
-## The order
-* 	model comment
-* 	extend
-* 	import (but should be avoid where possible)
-* 	replacable package (e.g. Medium)
-* 	parameter (only set a value, if it is almost a 100 % generic value)
-* 	variables
-* 	connectors
-* 	component instances
-* 	protected (within the protected part stick to the same order as above)
+* Do all library elements have a description?
 
-## Points to take care of
-* Do all paramaters, variables, models, etc. have a description?
-
-* Use "group" and "tab" annotations in order to achieve a good visualization window?
+* Do all paramaters and variables have a description?
 	
-* Stick to the [Namespace Requirements](https://github.com/RWTH-EBC/AixLib/wiki/Namespaces) and especially to the [Variable Naming](https://github.com/RWTH-EBC/AixLib/wiki/Variable-Naming)
-	
-* Use units
+* Stick to the [Namespace Requirements](https://github.com/RWTH-EBC/AixOCAT/wiki/Namespaces)
 
-* Absolute paths to classes! -> AixLib.Fluid.HeatExchangers.Radiator - Avoid: HeatExchangers.Radiator
-
-* No Absolute paths to files! E.g. search for `C:` or `D:`. Replace with modelica://AixLib/...
-
-* Is the documentation correct? 
-	* Read it carefully!
-	* Do links work?
-	* Revision section filled out?
-	* AixLib.UsersGuide.Conventions
-
-* Icons ok? (Avoid images!)
-
-* Stick to 80 characters per line!
-
-* Check model (F8 in Dymola)
-
-* Check whole library (AixLib) (F8 in Dymola)
-
-* Run examples of revised models
-
-* HTML Check: Will be done by Travis CI
+* Run examples of revised objects
 
 # What might be helpful?
+
+## Useful link
+[How to do a review on GitHub](https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request)
 
 ## List of Changed Files
 Open a (Windows) shell in the folder of your local repository:
