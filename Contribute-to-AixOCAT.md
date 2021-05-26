@@ -9,4 +9,3 @@ For more information on conventions and how to contibute see the subtopic in the
 |---|---|
 |[[Namespaces]]|All about naming in AixOCAT|
 |[[Documentation]]|Related to documentation|
-|[[Program structure]]|Related to programming|
