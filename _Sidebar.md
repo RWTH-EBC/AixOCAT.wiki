@@ -4,3 +4,4 @@
    * [NETWORK](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-NETWORK)
    * [BUILDING](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BUILDING)
 * [MQTT-ADS-Interface](https://github.com/RWTH-EBC/AixOCAT/wiki/mqtt-ads-interface)
+* [Git-Workflow](https://github.com/RWTH-EBC/AixOCAT/wiki/Git-Workflow)
