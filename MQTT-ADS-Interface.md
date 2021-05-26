@@ -4,6 +4,8 @@ Hence, it is responsible for reading data from the PLC system, converting it to 
 The interface is located in the interfaces folder and implemented in Python code.
 The main script is the mqtt_ads_interface.py, which contains the main class inlcuding individual classes for both communication interfaces, namely ads and mqtt. An additional function should support in fetching the readable and writable variables from the PLC and processing the data conversions.
 
+For installation use pip. Run `pip install -e "Path/to/this/repository/AixOCAT/Interfaces/Python/MQTT-ADS-interface"`
+
 The main class features following attributes and methods
 
 Attributes
