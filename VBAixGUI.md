@@ -1,0 +1,1 @@
+The VBAixGUI library contains several control elements to aid in the development of VB.NET-Forms Applications to control or monitor a test bench.
