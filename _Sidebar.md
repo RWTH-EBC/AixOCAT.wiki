@@ -8,6 +8,7 @@
    * [BUILDING](https://github.com/RWTH-EBC/AixOCAT/wiki/OSCAT-BUILDING)
 * [MQTT-ADS-Interface](https://github.com/RWTH-EBC/AixOCAT/wiki/mqtt-ads-interface)
 * [Git-Workflow](https://github.com/RWTH-EBC/AixOCAT/wiki/Git-Workflow)
+* [VBAixGui](https://github.com/RWTH-EBC/AixOCAT/wiki/VBAixGui)
 * [How to..](https://github.com/RWTH-EBC/AixOCAT/wiki/How-to..)
    * [Add images to the Wiki](https://github.com/RWTH-EBC/AixOCAT/wiki/How-to:-Add-images-to-the-Wiki)
    * [Do a review](https://github.com/RWTH-EBC/AixOCAT/wiki/How-to:-Do-a-review)
